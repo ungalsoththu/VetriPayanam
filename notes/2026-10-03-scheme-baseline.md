@@ -8,6 +8,8 @@ permalink: /baseline/
 
 `[VETRI] [VIDIYAL] [TNSTC] [MTC] [SETC]` — 2026-10-03. Anchor note: everything in the hub hangs off these sourced numbers.
 
+> **Updated 2026-12-29 (day 88):** this is the launch-window snapshot, kept as written on 3 October. The post-launch record — the Transport Department's 89.99 lakh/day figure (up from 72.64 lakh), GO No. 18 on disability travel, the still-missing reimbursement G.O., the tyre-shortage file and the riders' service complaints — is in [Three Months In — the Vetri Payanam Scorecard]({{ '/90-days/' | relative_url }}).
+
 ## 1. Genealogy
 
 | Date | Event | Source |
@@ -42,12 +44,12 @@ permalink: /baseline/
 
 Tracked in the G.O. ledger (`gos/GO-INDEX.md`) and the standing agenda below.
 
-1. Operational **G.O. number** for Vetri Payanam guidelines — not yet public. Rule 110 ≠ G.O.
-2. **Reimbursement mechanism**: rate per km/trip to each STC; Vidiyal-era arrears as precedent for fiscal risk.
-3. 2026–27 **budget line** for the scheme (₹6,000 cr estimate vs allocation).
-4. Whether **AC services / SETC long-haul / omni** remain excluded; exact "municipal limits" boundary definition for Express/LSS/Deluxe.
-5. ETM **gender-coded ticketing** data: public dashboards? weekly counts?
-6. Launch-week ground truth: conductor refusals, crowding, route coverage gaps.
+1. Operational **G.O. number** for Vetri Payanam guidelines — **still not public at day 88 (29 Dec)**. Rule 110 ≠ G.O.; the 2026 extraordinary-gazette index checked 29 Dec carries no Transport-department scheme instrument since 27 Oct.
+2. **Reimbursement mechanism**: rate per km/trip to each STC; Vidiyal-era arrears as precedent for fiscal risk — **still no order at day 88**. Minister (4 Nov): funds being allocated without hindrance; TOMUSA union (12 Nov): STC revenue down to ≤₹9 cr/day from ₹45–47 cr, government paying ₹25 cr/day, quarterly subsidy not disbursed; no official figure published to test either claim.
+3. 2026–27 **budget line** for the scheme (₹6,000 cr estimate vs allocation) — the 2026–27 Policy Note shows **₹3,999 cr BE** for zero-fare reimbursement on the pre-expansion basis (1,023.18 crore journeys to 23 Aug 2026; 71.70 lakh women/day); the expanded scheme's cost line is not published.
+4. Whether **AC services / SETC long-haul / omni** remain excluded; exact "municipal limits" boundary definition for Express/LSS/Deluxe — 340 Express/Deluxe buses were reclassified to ordinary fare on 9 Oct; GO No. 18 (disability extension, 27 Oct) also excludes AC; the scheme's own scope order is still to locate.
+5. ETM **gender-coded ticketing** data: public dashboards? weekly counts? — no published SOP or dataset at day 88; the department's PR 947 daily figure (72.64 → 89.99 lakh) is the only series; ETM locks are reported to block one ticket for more than two passengers (15 Dec).
+6. Launch-week ground truth: conductor refusals, crowding, route coverage gaps — logged through Oct–Dec: rider blockades (Ponneri 1 Dec, Srivaikuntam 3 Dec, Karur 3 Dec, Tha. Pettai 18 Dec), fare-charged scheme-bus tickets (Alangudi 7 Nov, Kanchipuram 5–8 Dec), refusals to stop, LED display boards (removed 27–28 Dec).
 
 ## 5. Naming ledger
 

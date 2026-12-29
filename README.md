@@ -16,7 +16,7 @@ Part of the [UngalSoththu](../README.md) desk — இது உங்கள் �
 
 | Folder | Purpose |
 | --- | --- |
-| `notes/` | Research notes & deep-dives (`YYYY-MM-DD-topic.md`); baseline note is the anchor |
+| `notes/` | Research notes & deep dives (`YYYY-MM-DD-topic.md`); baseline note is the anchor, `2026-12-29-90-days-scorecard.md` is the latest status |
 | `gos/` | Government-order ledger: Rule 110 announcements, scheme G.O.s, circulars, reimbursement orders — every row gets a G.O. number or a "to locate" flag |
 | `news/` | Day-to-day news log — single rolling file `news/NEWSLOG.md`, newest month section at bottom |
 | `social/` | Social-media analysis: X/Instagram/YouTube/WhatsApp sentiment, narratives, misinformation watch — single rolling file `social/SOCIALLOG.md` |
@@ -40,6 +40,7 @@ Jekyll (GitHub Pages) renders the md sources into pages on every push. Design: U
 | Page | Source | URL |
 | --- | --- | --- |
 | Landing | `index.html` | `/` |
+| Three Months In — Scorecard (day 88) | `notes/2026-12-29-90-days-scorecard.md` | `/90-days/` |
 | Scheme Baseline | `notes/2026-10-03-scheme-baseline.md` | `/baseline/` |
 | Fleet Composition | `notes/2026-10-03-fleet-composition.md` | `/fleet/` |
 | G.O. Ledger | `gos/GO-INDEX.md` | `/gos/` |
@@ -49,6 +50,16 @@ Jekyll (GitHub Pages) renders the md sources into pages on every push. Design: U
 
 Rules: pages carry Jekyll front matter (layout/permalink) at the top — never delete it; new pages get front matter + a nav link in `_layouts/default.html`; `README.md` and `data/` are excluded from the site build.
 - The desk's morning X thread (9 AM IST) covers transit-wide news; this hub is the scheme-specific archive.
+
+## Latest status (29 Dec 2026, day 88)
+
+- **Ridership:** 89.99 lakh women + transgender passengers/day, up from 72.64 lakh pre-expansion (Transport Dept PR 947, 30 Oct) — above the 84.32 lakh launch projection.
+- **Fleet:** 12,695 of 19,413 buses on the scheme (PR 947); 340 Express/Deluxe reclassified to ordinary fare (9 Oct); unions claim 1,000–1,500 buses parked, corporations deny it (1,621 tyres received to 15 Dec).
+- **Orders:** GO No. 18 (27 Oct) extends free travel to UDID holders (≥40% benchmark disability) plus one escort; **no scheme or reimbursement G.O. published in the extraordinary-gazette index at day 88**.
+- **Operators:** private-bus federation calls a 24-hour strike on 4 Jan 2027 and an indefinite shutdown from 11 Jan over fare revision and loss reimbursement.
+- **Riders:** December blockades over cancelled/skipped services; LED boards dropped the "வெற்றிப் பயணம்" text from 27 Dec (reported instruction).
+
+Full detail: `notes/2026-12-29-90-days-scorecard.md` → `/90-days/`. Baseline, fleet and political-economy notes carry dated day-88 updates.
 
 ## Research Agenda (standing)
 
