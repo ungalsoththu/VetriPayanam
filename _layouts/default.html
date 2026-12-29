@@ -5,61 +5,149 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} — {% endif %}Vetri Payanam வெற்றி பயணம் — TN Fare-Free Bus Travel Research Hub</title>
 <meta name="description" content="Open research hub monitoring Tamil Nadu's fare-free bus travel for women and transgender persons — Vidiyal Payanam (2021) to Magalir Vetri Payanam (Oct 2026). G.O. ledger, news log, social analysis, metrics.">
+<meta property="og:title" content="{% if page.title %}{{ page.title }} — {% endif %}Vetri Payanam · UngalSoththu — உங்கள் சொத்து">
+<meta property="og:image" content="https://ungalsoththu.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Share+Tech+Mono&family=Noto+Sans+Tamil:wght@600;700;900&display=swap" rel="stylesheet">
 <style>
-  :root { --us-bg:#0b2e2f; --us-fg:#eef7f5; --us-muted:#c9e4e0; --us-accent:#f0b429; --us-accent-alt:#8fd0c8; --us-card:rgba(17,52,53,0.85); --us-line:rgba(238,247,245,0.14); --us-danger:#c62828; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { font-family:'Inter','Noto Sans Tamil',sans-serif; background:var(--us-bg); color:var(--us-fg); line-height:1.65; }
-  nav { background:rgba(11,46,47,0.92); border-bottom:1px solid var(--us-line); padding:.8rem 1.25rem; display:flex; flex-wrap:wrap; gap:.2rem 1.2rem; align-items:baseline; max-width:960px; margin:0 auto; }
-  nav .brand { font-weight:800; text-decoration:none; color:var(--us-fg); margin-right:.8rem; }
-  nav .brand .ta { color:var(--us-accent); font-weight:600; }
-  nav a { color:var(--us-muted); text-decoration:none; font-size:.92rem; }
-  nav a:hover { color:var(--us-accent); }
-  nav a.active { color:var(--us-accent); font-weight:700; }
-  .wrap { max-width:880px; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
-  .kicker { font-family:'Noto Sans Tamil',sans-serif; color:var(--us-accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
-  h1 { font-size:2.2rem; line-height:1.2; margin:.4rem 0 .6rem; font-weight:800; }
-  h1 .ta { display:block; font-size:1.4rem; color:var(--us-muted); font-weight:400; margin-top:.3rem; }
-  .lede { font-size:1.05rem; color:var(--us-muted); max-width:42rem; }
-  .status { display:table; background:#e8f0e8; color:#2e5d34; border:1px solid #c4dcc6; border-radius:999px; padding:.15rem .8rem; font-size:.8rem; margin-top:1rem; }
-  h2 { font-size:1.15rem; margin:2.2rem 0 .7rem; border-bottom:2px solid var(--us-accent); display:inline-block; padding-bottom:.15rem; }
-  h3 { font-size:1rem; margin:1.6rem 0 .5rem; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:.8rem; margin-top:1rem; }
-  .card { display:block; background:var(--us-card); border:1px solid var(--us-line); border-radius:12px; padding:1rem 1.1rem; text-decoration:none; color:var(--us-fg); transition:border-color .15s; }
-  .card:hover { border-color:var(--us-accent); }
-  .card b { display:block; }
-  .card span { font-size:.85rem; color:var(--us-muted); }
-  table { width:100%; border-collapse:collapse; background:var(--us-card); border:1px solid var(--us-line); border-radius:10px; overflow:hidden; font-size:.88rem; margin-top:1rem; }
-  th, td { text-align:left; padding:.5rem .7rem; border-bottom:1px solid var(--us-line); vertical-align:top; }
-  th { background:rgba(238,247,245,0.06); font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:var(--us-muted); }
-  tr:last-child td { border-bottom:none; }
-  td a, .prose a { color:var(--us-accent-alt); }
-  .note { font-size:.82rem; color:var(--us-muted); margin-top:.5rem; }
-  .prose ul, .prose ol { margin:.6rem 0 .6rem 1.4rem; }
-  .prose p { margin:.6rem 0; }
-  .prose blockquote { border-left:3px solid var(--us-line); margin:.8rem 0; padding:.2rem 0 .2rem 1rem; color:var(--us-muted); }
-  footer { margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--us-line); font-size:.85rem; color:var(--us-muted); }
-  footer a { color:var(--us-accent-alt); }
+  /* UngalSoththu design language v1.1 — "Mascot blueprint" (same tokens as ungalsoththu.github.io) */
+  :root{--paper:#ffffff;--ink:#1f2c4e;--royal:#2f4d95;--sky:#58b7d8;--skypale:#d9ecf6;
+    --orange:#d9772b;--steel:#5f6e8f;--line:#d5e0ee;--deep:#1c2a4a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#eef3f9;color:var(--ink);
+    font-family:'Oswald','DejaVu Sans',sans-serif;line-height:1.6;font-weight:500}
+  a{color:var(--royal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 64px}
+
+  /* top nav */
+  nav.top{display:flex;justify-content:space-between;align-items:center;gap:12px 16px;
+    padding:20px 0 16px;border-bottom:2px solid var(--royal);flex-wrap:wrap;
+    font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:1.5px}
+  nav.top .brand{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:12px;letter-spacing:2px;font-size:15px}
+  nav.top .brand img{width:44px;height:44px;border-radius:10px;border:2px solid var(--sky);background:#fff;display:block}
+  nav.top .brand b{color:var(--royal);font-weight:400}
+  nav.top .links{display:flex;gap:12px 16px;flex-wrap:wrap}
+  nav.top .links a{text-decoration:none}
+  nav.top .links a:hover{text-decoration:underline}
+  nav.top .links a.active{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--sky)}
+
+  /* hub landing */
+  .kicker{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
+    color:var(--orange);text-transform:uppercase;margin-top:26px}
+  h1.head{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:46px;
+    line-height:1.05;color:var(--royal);margin:10px 0 14px;letter-spacing:.5px;
+    text-shadow:3px 4px 0 var(--skypale)}
+  h1.head .ta{display:block;font-family:'Noto Sans Tamil',sans-serif;font-weight:900;
+    font-size:24px;line-height:1.4;color:var(--orange);letter-spacing:0;text-shadow:none;margin-top:10px}
+  .hub-mascot{display:flex;justify-content:flex-end;margin-top:-8px}
+  .hub-mascot img{width:120px;height:120px;border-radius:24px;border:3px solid var(--sky);
+    background:#fff;box-shadow:6px 8px 0 var(--skypale)}
+  .lede{font-size:21px;font-weight:500;color:var(--ink);margin:0 0 8px}
+  .status{display:inline-block;margin-top:12px;background:var(--paper);border:1px solid var(--sky);
+    border-radius:999px;padding:3px 12px;font-family:'Share Tech Mono',monospace;
+    font-size:12px;letter-spacing:1px;color:var(--royal)}
+  h2.sec{font-family:'Share Tech Mono',monospace;font-size:14px;letter-spacing:3px;
+    text-transform:uppercase;color:var(--orange);margin:42px 0 8px;
+    border-top:1px solid var(--line);padding-top:16px}
+  .hub-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:16px 18px;display:block;border-top:5px solid var(--sky);text-decoration:none;color:var(--ink)}
+  a.card:hover{border-color:var(--royal);text-decoration:none}
+  .card .tag{font-family:'Share Tech Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--orange)}
+  .card h3{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:24px;line-height:1.15;
+    color:var(--royal);letter-spacing:.5px;margin:6px 0 4px;text-shadow:2px 3px 0 var(--skypale)}
+  .card h3 a{color:inherit}
+  .card p{font-size:15px;color:var(--steel);margin:0}
+  .card .meta{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--steel);
+    margin-top:10px;letter-spacing:1px}
+  .stat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:16px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:16px 18px;border-top:5px solid var(--sky)}
+  .stat .v{font-family:'Anton','DejaVu Sans',sans-serif;font-size:32px;line-height:1.05;
+    color:var(--royal);letter-spacing:.5px}
+  .stat .k{font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--orange);margin:4px 0 6px}
+  .stat p{font-size:13.5px;color:var(--steel);margin:0}
+  .note{font-family:'Share Tech Mono',monospace;font-size:12px;color:var(--steel);
+    margin-top:12px;line-height:1.6}
+  .note a{text-decoration:underline}
+
+  /* markdown pages (report / ledger / log) */
+  article.receipt{max-width:860px;margin:34px auto 0;background:var(--paper);
+    border:1px solid var(--line);border-radius:14px;padding:30px 34px 34px}
+  article.receipt .kicker{margin-top:0}
+  article h1{font-family:'Anton','DejaVu Sans',sans-serif;font-weight:400;font-size:34px;
+    line-height:1.12;color:var(--royal);letter-spacing:.5px;margin:6px 0 14px;
+    text-shadow:2px 3px 0 var(--skypale)}
+  article h2{font-family:'Share Tech Mono',monospace;font-size:13px;letter-spacing:2.5px;
+    text-transform:uppercase;color:var(--orange);margin:30px 0 10px;
+    border-top:1px solid var(--line);padding-top:14px}
+  article h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:20px;color:var(--royal);margin:20px 0 6px}
+  article p{margin:10px 0}
+  article ul,article ol{margin:10px 0 10px 22px}
+  article li{padding:3px 0}
+  article strong{font-weight:600}
+  article a{color:var(--royal);text-decoration:underline;word-break:break-word}
+  article blockquote{border-left:3px solid var(--sky);background:#f5f9fd;
+    margin:14px 0;padding:8px 16px;border-radius:0 8px 8px 0}
+  article hr{border:none;border-top:1px solid var(--line);margin:22px 0}
+  article .lede{font-size:19px}
+  article .note{font-family:'Share Tech Mono',monospace}
+  code{font-family:'Share Tech Mono',monospace;font-size:.88em;background:#f2f6fb;
+    border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--steel)}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+  table th{text-align:left;font-family:'Share Tech Mono',monospace;font-size:11px;
+    letter-spacing:1.5px;color:var(--steel);font-weight:400;text-transform:uppercase;
+    padding:6px 10px 6px 0;border-bottom:2px solid var(--sky)}
+  table td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line);
+    vertical-align:top;font-weight:500}
+  dt{font-weight:600;color:var(--royal)}
+  dd{margin:2px 0 10px}
+  nav.toc{font-family:'Share Tech Mono',monospace;font-size:13px;color:var(--steel);margin:16px 0}
+  nav.toc ul{margin:10px 0 10px 20px}
+
+  /* footer band */
+  footer.site{margin-top:56px;background:var(--deep);border-radius:14px;padding:22px 26px;
+    font-size:14px;color:#9fc3e8;font-weight:400;line-height:1.6}
+  footer.site a{color:#fff;text-decoration:underline}
+  footer.site .ta-line{color:var(--sky);font-weight:700;margin-top:6px}
+
+  /* compact hub landing on small screens */
+  @media (max-width:640px){
+    h1.head{font-size:34px}
+    h1.head .ta{font-size:19px}
+    article.receipt{padding:22px 20px 26px}
+    table{font-size:13.5px}
+  }
 </style>
 </head>
 <body>
-<nav>
-  <a class="brand" href="{{ '/' | relative_url }}">UngalSoththu <span class="ta">உங்கள் சொத்து</span> · Vetri Payanam</a>
-  <a href="{{ '/' | relative_url }}" {% if page.url == "/" %}class="active"{% endif %}>Home</a>
-  <a href="{{ '/baseline/' | relative_url }}" {% if page.url == "/baseline/" %}class="active"{% endif %}>Baseline</a>
-  <a href="{{ '/fleet/' | relative_url }}" {% if page.url == "/fleet/" %}class="active"{% endif %}>Fleet</a>
-  <a href="{{ '/gos/' | relative_url }}" {% if page.url == "/gos/" %}class="active"{% endif %}>G.O. Ledger</a>
-  <a href="{{ '/news/' | relative_url }}" {% if page.url == "/news/" %}class="active"{% endif %}>News</a>
-  <a href="{{ '/social/' | relative_url }}" {% if page.url == "/social/" %}class="active"{% endif %}>Social</a>
-  <a href="{{ '/data/' | relative_url }}" {% if page.url == "/data/" %}class="active"{% endif %}>Data</a>
-</nav>
 <div class="wrap">
+<nav class="top">
+  <a class="brand" href="https://ungalsoththu.github.io/"><img src="{{ '/mascot.png' | relative_url }}" alt="UngalSoththu mascot">UNGAL<b>·</b>SOTHTHU <b>·</b> உங்கள் சொத்து</a>
+  <div class="links">
+    <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
+    <a href="{{ '/baseline/' | relative_url }}"{% if page.url == "/baseline/" %} class="active"{% endif %}>Baseline</a>
+    <a href="{{ '/fleet/' | relative_url }}"{% if page.url == "/fleet/" %} class="active"{% endif %}>Fleet</a>
+    <a href="{{ '/gos/' | relative_url }}"{% if page.url == "/gos/" %} class="active"{% endif %}>G.O. Ledger</a>
+    <a href="{{ '/news/' | relative_url }}"{% if page.url == "/news/" %} class="active"{% endif %}>News</a>
+    <a href="{{ '/social/' | relative_url }}"{% if page.url == "/social/" %} class="active"{% endif %}>Social</a>
+    <a href="{{ '/data/' | relative_url }}"{% if page.url == "/data/" %} class="active"{% endif %}>Data</a>
+  </div>
+</nav>
+{% if page.url == "/" %}
 {{ content }}
-<footer>
-    Part of the <a href="https://ungalsoththu.github.io/">UngalSoththu</a> desk · Repo: <a href="https://github.com/ungalsoththu/VetriPayanam">ungalsoththu/VetriPayanam</a> · Companion: <a href="https://github.com/ungalsoththu/VandiPattiyal">Vandi Pattiyal</a> (MTC fleet explorer)<br>
-    Monitoring, not endorsement. Every number sourced. No rider personal data.
+{% else %}
+<article class="receipt">
+{{ content }}
+</article>
+{% endif %}
+<footer class="site">
+  <div>Part of the <a href="https://ungalsoththu.github.io/">UngalSoththu desk</a> · Repo: <a href="https://github.com/ungalsoththu/VetriPayanam">ungalsoththu/VetriPayanam</a> · Companion: <a href="https://github.com/ungalsoththu/VandiPattiyal">Vandi Pattiyal</a> (MTC fleet explorer). Monitoring, not endorsement. Every number sourced. No rider personal data.</div>
+  <div class="ta-line">Public transit is a public asset. இது உங்கள் சொத்து.</div>
 </footer>
 </div>
 </body>

@@ -35,7 +35,7 @@ Part of the [UngalSoththu](../README.md) desk — இது உங்கள் �
 
 ## Site
 
-Jekyll (GitHub Pages) renders the md sources into pages on every push:
+Jekyll (GitHub Pages) renders the md sources into pages on every push. Design: UngalSoththu v1.1 "Mascot blueprint" (tokens/fonts/mascot nav in `_layouts/default.html`, same as ungalsoththu.github.io):
 
 | Page | Source | URL |
 | --- | --- | --- |
